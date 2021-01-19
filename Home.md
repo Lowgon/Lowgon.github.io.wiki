@@ -1,0 +1,1 @@
+![](https://github.com/Lowgon/Lowgon.github.io/images/d-parastrata.jpeg)
